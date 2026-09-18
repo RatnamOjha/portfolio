@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Ratnam Ojha — backend and AI systems engineer. Builds services end to end in Python, FastAPI, PostgreSQL and React, then owns them in production." />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>Ratnam Ojha — Software Engineer</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div class="gate-shutters" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="gate-inner">
+        <p class="gate-issue"><span>Issue #01</span><span>The origin issue</span></p>
+        <h2 class="gate-title" id="gate-title"><span>Ratnam</span> <span>Ojha</span></h2>
+        <div class="gate-loader" aria-hidden="true">
+          <div class="gate-bar"><span></span></div>
+          <span class="gate-count">000</span>
+        </div>
+        <div class="gate-actions" hidden>
+          <button class="gate-button gate-button--primary" type="button" data-enter="sound">
+            <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            Enter with sound
+          </button>
+          <button class="gate-button" type="button" data-enter="silent">Enter muted</button>
+        </div>
+        <p class="gate-note">Soundtrack — <em>Everything I Am</em></p>
+      </div>
+    </div>
+
+    <audio id="soundtrack" src="assets/everything-i-am.mp3" loop preload="auto"></audio>
+    <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false" aria-label="Background music: Everything I Am" title="Play music">
+      <span class="sound-label" aria-hidden="true"><small>Now playing</small>Everything I Am</span>
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </button>
+
+    <div class="cursor" aria-hidden="true"><span class="cursor-ring"><span class="cursor-label"></span></span><span class="cursor-dot"></span></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ratnam Ojha, home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" /><path d="M20 2v36M2 20h36M7.3 7.3l25.4 25.4M32.7 7.3 7.3 32.7" /><circle cx="20" cy="20" r="9" /></svg>
+        <span>Ratnam Ojha</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a class="roll" href="#about"><span data-text="About">About</span></a>
+        <a class="roll" href="#work"><span data-text="Work">Work</span></a>
+        <a class="roll" href="#projects"><span data-text="Projects">Projects</span></a>
+        <a class="roll" href="#contact"><span data-text="Contact">Contact</span></a>
+      </nav>
+      <a class="header-status" href="#contact"><span></span> Available for select work</a>
+    </header>
+
+    <div class="page-counter" aria-hidden="true">Pg.<span class="page-counter-window"><span class="page-counter-num">01</span></span>/ 06</div>
+
+    <main id="main">
+      <section class="cover" id="top" data-page="01">
+        <div class="cover-bg" aria-hidden="true">
+          <div class="speedlines"></div>
+          <div class="cover-glow"></div>
+          <div class="halftone cover-halftone"></div>
+        </div>
+
+        <div class="cover-meta">
+          <span class="issue-box"><b>#01</b><span>The origin<br />issue</span></span>
+          <span class="cover-roles">Software engineer <i>✦</i> AI systems <i>✦</i> Backend</span>
+          <span class="cover-vol">Vol. <span data-year></span> — India</span>
+        </div>
+
+        <div class="cover-title">
+          <h1 class="masthead">
+            <span class="sr-only">Ratnam Ojha</span>
+            <span class="masthead-line masthead-line--first" aria-hidden="true" data-split="chars">Ratnam</span>
+            <span class="masthead-line masthead-line--last" aria-hidden="true" data-split="chars">Ojha</span>
+          </h1>
+          <p class="caption-box"><small>Narration</small>I’m Ratnam Ojha. I design clear, resilient systems for the messy problems that matter.</p>
+        </div>
+
+        <div class="emblem" aria-hidden="true">
+          <svg class="emblem-ring" viewBox="0 0 200 200">
+            <defs><path id="ring-path" d="M100 100m-80 0a80 80 0 1 1 160 0a80 80 0 1 1-160 0" /></defs>
+            <circle class="emblem-outline" cx="100" cy="100" r="95" />
+            <circle class="emblem-outline emblem-outline--dashed" cx="100" cy="100" r="69" />
+            <text class="emblem-text"><textPath href="#ring-path" textLength="498" lengthAdjust="spacing">Software engineer ✦ AI systems ✦ Backend ✦ Ideas made real ✦</textPath></text>
+          </svg>
+          <svg class="emblem-core" viewBox="0 0 200 200">
+            <defs>
+              <pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.25" fill="#5c0409" /></pattern>
+              <radialGradient id="shade" cx=".28" cy=".25" r=".9"><stop offset=".35" stop-color="#000" /><stop offset="1" stop-color="#fff" /></radialGradient>
+              <mask id="shade-mask"><circle cx="100" cy="100" r="62" fill="url(#shade)" /></mask>
+            </defs>
+            <g>
+              <circle class="emblem-disc" cx="100" cy="100" r="62" />
+              <circle cx="100" cy="100" r="62" fill="url(#dots)" mask="url(#shade-mask)" />
+              <g class="emblem-web">
+                <path pathLength="1" d="M100 100L111.5 43.2M100 100L148.3 68M100 100L156.8 111.5M100 100L132 148.3M100 100L88.5 156.8M100 100L51.7 132M100 100L43.2 88.5M100 100L68 51.7" />
+                <path pathLength="1" d="M103 85.3Q107 89.5 112.5 91.7Q112.4 97.6 114.7 103Q110.5 107 108.3 112.5Q102.4 112.4 97 114.7Q93 110.5 87.5 108.3Q87.6 102.4 85.3 97Q89.5 93 91.7 87.5Q97.6 87.6 103 85.3Z" />
+                <path pathLength="1" d="M105.4 73.5Q112.7 81.2 122.5 85.1Q122.3 95.7 126.5 105.4Q118.8 112.7 114.9 122.5Q104.3 122.3 94.6 126.5Q87.3 118.8 77.5 114.9Q77.7 104.3 73.5 94.6Q81.2 87.3 85.1 77.5Q95.7 77.7 105.4 73.5Z" />
+                <path pathLength="1" d="M107.7 61.8Q118.3 72.8 132.5 78.5Q132.2 93.7 138.2 107.7Q127.2 118.3 121.5 132.5Q106.3 132.2 92.3 138.2Q81.7 127.2 67.5 121.5Q67.8 106.3 61.8 92.3Q72.8 81.7 78.5 67.5Q93.7 67.8 107.7 61.8Z" />
+                <path pathLength="1" d="M110.1 50Q123.9 64.5 142.5 71.8Q142 91.8 150 110.1Q135.5 123.9 128.2 142.5Q108.2 142 89.9 150Q76.1 135.5 57.5 128.2Q58 108.2 50 89.9Q64.5 76.1 71.8 57.5Q91.8 58 110.1 50Z" />
+              </g>
+              <text class="emblem-mono" x="100" y="117" text-anchor="middle">RO</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="starburst" aria-hidden="true">
+          <svg viewBox="0 0 220 220"><polygon points="210,110 188.3,123.8 201.3,143.2 175.2,147.6 181,169.6 159.6,169.1 158.4,193.8 136.9,183.8 126.1,201 110,187.3 93.8,201.7 83.4,183.1 64.1,189.5 61.5,167.8 36.3,171.9 42.2,149.1 22.6,141.8 36.8,122.9 16.8,110 34.4,96.7 24.7,79 41.7,70.6 34.3,46.5 60.5,51 64.6,31.4 83.3,36.6 93.8,17.9 110,32.5 125.8,20.5 137.2,35.3 158.1,26.6 158.9,51.8 180.2,51.1 175.8,72 202.5,76.3 184.6,96.8" /></svg>
+          <span>Ideas,<br />made real!</span>
+        </div>
+
+        <div class="cover-foot">
+          <span class="scroll-cue"><i></i> Scroll to begin</span>
+          <a class="btn-comic" href="#about"><span>Read the origin</span><b aria-hidden="true">↓</b></a>
+        </div>
+      </section>
+
+      <div class="tapes" aria-hidden="true">
+        <div class="tape tape--red"><div class="tape-track"><span>Open to select work ✦ Based in India ✦ Working globally ✦ Open to select work ✦ Based in India ✦ Working globally ✦&nbsp;</span></div></div>
+        <div class="tape tape--yellow"><div class="tape-track"><span>AI systems ✦ Backend engineering ✦ Product instinct ✦ AI systems ✦ Backend engineering ✦ Product instinct ✦&nbsp;</span></div></div>
+      </div>
+
+      <section class="chapter origin" id="about" data-page="02">
+        <header class="chapter-head">
+          <p class="chapter-label"><span>Chapter 01</span><span>Origin</span></p>
+          <h2 class="chapter-title" data-split="words">A builder with a systems <em>mindset.</em></h2>
+        </header>
+
+        <div class="panels">
+          <article class="panel panel--story">
+            <div class="panel-art" aria-hidden="true"><span class="halftone"></span><span class="action-lines"></span><span class="panel-numeral">#01</span></div>
+            <div class="panel-body">
+              <p class="panel-caption">Narration</p>
+              <p class="panel-lead">I’m drawn to the place where useful software meets difficult infrastructure: agentic systems, backend platforms, and the small details that make products feel inevitable.</p>
+              <p>My approach blends careful engineering with product instinct.</p>
+            </div>
+          </article>
+
+          <article class="panel panel--powers">
+            <p class="panel-caption">Powers</p>
+            <ul class="powers">
+              <li><span class="power-no">A</span><div><h3>AI / ML systems</h3><p>Agentic workflows, retrieval, and reasoning layers.</p></div></li>
+              <li><span class="power-no">B</span><div><h3>Backend engineering</h3><p>Platforms that stay calm under pressure.</p></div></li>
+              <li><span class="power-no">C</span><div><h3>Product instinct</h3><p>The details that make software feel inevitable.</p></div></li>
+            </ul>
+          </article>
+
+          <article class="panel panel--base">
+            <p class="panel-caption">Base of operations</p>
+            <div class="radar" aria-hidden="true"><span class="radar-sweep"></span><span class="radar-blip"></span></div>
+            <div>
+              <h3>India · working globally</h3>
+              <p class="coords">28.6139° N / 77.2090° E</p>
+            </div>
+          </article>
+
+          <figure class="panel panel--quote">
+            <div class="panel-art" aria-hidden="true"><span class="halftone"></span></div>
+            <blockquote class="bubble">
+              <p>Trace the thread. Understand the constraint. Make the next move <em>count.</em></p>
+            </blockquote>
+            <figcaption>— Operating principle</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="chapter missions" id="work" data-page="03">
+        <header class="chapter-head chapter-head--split">
+          <div>
+            <p class="chapter-label"><span>Chapter 02</span><span>Missions</span></p>
+            <h2 class="chapter-title" data-split="words">Where I’ve <em>built.</em></h2>
+          </div>
+          <p class="chapter-note">Selected roles and high-ownership work across product, AI, and infrastructure.</p>
+        </header>
+
+        <ol class="mission-list">
+          <li class="mission">
+            <span class="mission-no" aria-hidden="true">01</span>
+            <div class="mission-when"><span>June 2026 – Sept. 2026</span><span class="mission-where">San Francisco · Remote</span><span class="mission-status">Complete</span></div>
+            <div class="mission-title"><h3>Software Engineer Intern</h3><p>Omi AI</p></div>
+            <ul class="mission-log">
+              <li>Isolated a <strong>50-minute total transcription outage</strong> across application, provider API and network layers, then rebuilt the provider fallback chain so the path degrades instead of failing <span class="pr">PR #11814</span></li>
+              <li>Redesigned public developer API upload limits from one global ceiling to per-route limits, closing a rate-limit gap that had <strong>doubled per-key throughput</strong> <span class="pr">PR #8251</span></li>
+              <li>Found and fixed a <strong>prompt-injection route</strong> that let private user data leave through a server-side tool <span class="pr">PR #11857</span></li>
+              <li>Closed <strong>four silent failure points</strong> where a provider refusal was indistinguishable from silence <span class="pr">PR #11090</span></li>
+            </ul>
+          </li>
+          <li class="mission">
+            <span class="mission-no" aria-hidden="true">02</span>
+            <div class="mission-when"><span>July 2026 – Aug. 2026</span><span class="mission-where">Gurugram · Hybrid</span><span class="mission-status">Complete</span></div>
+            <div class="mission-title">
+              <h3>Software Development Engineer Intern</h3><p>Dcluttr</p>
+              <ul class="stack" aria-label="Stack"><li>TypeScript</li><li>Mastra</li><li>MCP</li><li>PostgreSQL</li><li>ClickHouse</li></ul>
+            </div>
+            <ul class="mission-log">
+              <li>Fixed two anti-hallucination verifier bugs that marked valid figures untraceable; added prior-turn and aggregate evidence checks, then confirmed <strong>fabricated figures were still rejected</strong> on live warehouse data</li>
+              <li>Cut worst-case verifier latency from <strong>1.9s to 16ms</strong> by replacing O(n²) pairwise search with sorted-window binary search</li>
+              <li>Built a <strong>200K-case differential fuzzing harness</strong> against the original implementation, catching a regression that 27 passing unit tests missed</li>
+              <li>Reduced stored conversation size <strong>70%</strong> (1.82MB to 553KB over 302 messages) by dropping tool traces before persistence, saving ~318K estimated recall tokens</li>
+            </ul>
+          </li>
+          <li class="mission">
+            <span class="mission-no" aria-hidden="true">03</span>
+            <div class="mission-when"><span>Aug. 2025 – Dec. 2025</span><span class="mission-where">New Delhi</span><span class="mission-status">Complete</span></div>
+            <div class="mission-title">
+              <h3>Research Intern</h3><p>IIM Ranchi</p>
+              <ul class="stack" aria-label="Methods"><li>SMOTE</li><li>BERT</li></ul>
+            </div>
+            <ul class="mission-log">
+              <li>Identified <strong>class imbalance</strong> in educational chatbot datasets as a key barrier to adoption, leading to biased intent recognition and poor student experience</li>
+              <li>Applied <strong>SMOTE-based resampling</strong> and distribution analysis to balance minority intent classes, improving model fairness and robustness across underrepresented student queries</li>
+              <li>Evaluated <strong>transformer-based architectures (BERT)</strong> to better capture contextual and semantic nuances, enabling more reliable and adaptive conversational responses for diverse learning needs</li>
+            </ul>
+          </li>
+          <li class="mission">
+            <span class="mission-no" aria-hidden="true">04</span>
+            <div class="mission-when"><span>July 2025 – Aug. 2025</span><span class="mission-status">Complete</span></div>
+            <div class="mission-title">
+              <h3>AI Engineer Intern</h3><p>Kaiten Software</p>
+              <ul class="stack" aria-label="Stack"><li>GPT-4.0 API</li><li>n8n</li><li>ERPNext</li><li>Whatsera</li></ul>
+            </div>
+            <ul class="mission-log">
+              <li>Addressed high manual customer support overhead by developing <strong>AI-powered WhatsApp and website chatbots</strong> using GPT-4.0 APIs, significantly automating first-level customer interactions</li>
+              <li>Designed and deployed an <strong>end-to-end automated lead management pipeline</strong> using n8n workflows and ERPNext, enabling AI agents to autonomously collect, track, and follow up on leads until human intervention was required</li>
+              <li>Orchestrated <strong>multi-platform system integration</strong> across ERPNext (CRM), n8n (workflow automation), and external APIs (Whatsera, GPT-4.0), resulting in a cohesive, scalable customer engagement and lead-nurturing ecosystem</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="chapter arsenal" id="projects" data-page="04">
+        <div class="arsenal-inner">
+          <header class="chapter-head arsenal-head">
+            <p class="chapter-label"><span>Chapter 03</span><span>Arsenal</span></p>
+            <h2 class="chapter-title" data-split="words">Things that <em>connect.</em></h2>
+            <p class="chapter-note">A few gadgets from the workbench. Each one begins with a precise problem, then earns its complexity.</p>
+          </header>
+
+          <div class="arsenal-track">
+            <article class="gadget">
+              <div class="gadget-visual gadget-visual--intent" aria-hidden="true">
+                <div class="gadget-layer"><span class="orb orb-one"></span><span class="orb orb-two"></span><svg viewBox="0 0 400 260" preserveAspectRatio="none"><path d="M12 202 C78 90 133 84 202 139 S314 231 390 52" /><path d="M33 224 C94 164 147 176 187 204 S302 242 376 126" /><circle cx="202" cy="139" r="44" /></svg><span class="verdicts"><b>Allow</b><b>Review</b><b>Deny</b></span></div>
+                <span class="halftone"></span>
+              </div>
+              <div class="gadget-body">
+                <p class="gadget-index">01 / AI agents × payments</p>
+                <h3>IntentGuard</h3>
+                <p class="gadget-desc">A policy-enforcement gateway between autonomous AI agents and payment systems. Every action gets allow, human review or deny — from signed intent, spend caps and risk scoring.</p>
+                <dl class="gadget-stats">
+                  <div><dt>p95 latency</dt><dd data-count="9.6" data-decimals="1" data-suffix="ms">9.6ms</dd></div>
+                  <div><dt>Requests / sec</dt><dd data-count="2000" data-prefix="~" data-format="thousands">~2,000</dd></div>
+                  <div><dt>Overspend, 8 replicas</dt><dd data-count="0">0</dd></div>
+                </dl>
+                <p class="gadget-stack">Python · FastAPI · PostgreSQL · OPA/Rego · Redis · Next.js · Docker</p>
+                <div class="gadget-links"><a class="gadget-link" href="https://github.com/RatnamOjha/IntentGuard" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+              </div>
+            </article>
+
+            <article class="gadget">
+              <div class="gadget-visual gadget-visual--cerealia" aria-hidden="true">
+                <div class="gadget-layer"><span class="sun"></span><span class="furrows"></span><span class="bars"><i style="--h: .92"></i><i style="--h: .76"></i><i style="--h: .62"></i><i style="--h: .5"></i><i style="--h: .38"></i><i style="--h: .27"></i></span></div>
+                <span class="halftone"></span>
+              </div>
+              <div class="gadget-body">
+                <p class="gadget-index">02 / Agri-data × ML</p>
+                <h3>Cerealia</h3>
+                <p class="gadget-desc">Ranks crops across 36 Indian states and UTs by risk-adjusted return, not one predicted crop — an ML suitability model combined with yield, price, water and risk data.</p>
+                <dl class="gadget-stats">
+                  <div><dt>Govt. records</dt><dd data-count="246" data-suffix="K">246K</dd></div>
+                  <div><dt>Districts</dt><dd data-count="646">646</dd></div>
+                  <div><dt>Crops</dt><dd data-count="124">124</dd></div>
+                </dl>
+                <p class="gadget-stack">Python · FastAPI · scikit-learn · pandas · React · D3 · Groq</p>
+                <div class="gadget-links">
+                  <a class="gadget-link" href="https://cerealia.onrender.com/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
+                  <a class="gadget-link" href="https://github.com/RatnamOjha/cerealia" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gadget">
+              <div class="gadget-visual gadget-visual--arxiv" aria-hidden="true">
+                <div class="gadget-layer"><span class="sheet sheet-a"></span><span class="sheet sheet-b"></span><span class="sheet sheet-c"><i class="hit hit-1"></i><i class="hit hit-2"></i><i class="hit hit-3"></i></span><span class="query">search("tool calling")</span><i class="scanline"></i></div>
+                <span class="halftone"></span>
+              </div>
+              <div class="gadget-body">
+                <p class="gadget-index">03 / MCP × Search</p>
+                <h3>ArXiv Research Intelligence Server</h3>
+                <p class="gadget-desc">An MCP server exposing a live paper index to language models: six tools over search and document QA, an edge-case suite, and a deploy on every push.</p>
+                <dl class="gadget-stats">
+                  <div><dt>MCP tools</dt><dd data-count="6">6</dd></div>
+                  <div><dt>Index per doc, from 8s</dt><dd>&lt;1s</dd></div>
+                  <div><dt>Replaced 90MB embeddings</dt><dd>BM25</dd></div>
+                </dl>
+                <p class="gadget-stack">Python · MCP · BM25 + RRF · asyncio · GitHub Actions</p>
+                <div class="gadget-links">
+                  <a class="gadget-link" href="https://ratnamojha.github.io/arvix-mcp-server/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
+                  <a class="gadget-link" href="https://github.com/RatnamOjha/arvix-mcp-server" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gadget gadget--more">
+              <p class="gadget-index">To be continued…</p>
+              <h3>More in<br />the lab.</h3>
+              <a class="btn-comic" id="lab-link" href="#" target="_blank" rel="noreferrer"><span>Visit GitHub</span><b aria-hidden="true">↗</b></a>
+            </article>
+          </div>
+        </div>
+        <div class="arsenal-progress" aria-hidden="true"><span></span></div>
+      </section>
+
+      <section class="chapter unmasked" id="beyond" data-page="05">
+        <svg class="mask-art" viewBox="0 0 320 140" aria-hidden="true"><path d="M160 46c-18-24-60-40-104-30C24 23 6 42 10 70c4 32 34 54 70 52 34-2 56-22 80-42 24 20 46 40 80 42 36 2 66-20 70-52 4-28-14-47-46-54-44-10-86 6-104 30Z" /><path class="mask-eye" d="M52 72c10-16 38-22 58-8-10 20-44 26-58 8Z" /><path class="mask-eye" d="M268 72c-10-16-38-22-58-8 10 20 44 26 58 8Z" /></svg>
+        <div class="unmasked-layout">
+          <header class="chapter-head">
+            <p class="chapter-label"><span>Chapter 04</span><span>Beyond the mask</span></p>
+            <h2 class="chapter-title" data-split="words">The rest of the <em>story.</em></h2>
+          </header>
+          <div class="unmasked-right">
+            <p class="unmasked-copy">Good engineering comes from paying attention. Mine is shaped by cinema, open internet rabbit holes, and the occasional late-night prototype.</p>
+            <p class="panel-caption panel-caption--ink">Allies &amp; hideouts</p>
+            <div class="social-list" id="social-links"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal" id="contact" data-page="06">
+        <div class="signal-sky" aria-hidden="true">
+          <span class="stars"></span>
+          <span class="cloud cloud-a"></span><span class="cloud cloud-b"></span><span class="cloud cloud-c"></span>
+          <div class="beam-rig">
+            <span class="beam"></span>
+            <div class="beam-spot"><svg class="beam-emblem" viewBox="0 0 200 200"></svg></div>
+          </div>
+        </div>
+        <svg class="skyline skyline--far" aria-hidden="true" preserveAspectRatio="none"></svg>
+        <svg class="skyline skyline--near" aria-hidden="true" preserveAspectRatio="none"></svg>
+
+        <div class="signal-content">
+          <p class="chapter-label"><span>Chapter 05</span><span>The signal</span></p>
+          <h2 class="signal-title" data-split="words">Send the <em>signal.</em></h2>
+          <p class="signal-copy">Have an interesting problem? Light it up — I’ll answer.</p>
+          <a class="signal-email" id="email-link" href="mailto:ratnamojha71@gmail.com"><span class="signal-email-text">ratnamojha71@gmail.com</span> <b aria-hidden="true">↗</b></a>
+        </div>
+
+        <footer class="signal-footer">
+          <span>© <span data-year></span> Ratnam Ojha</span>
+          <span>To be continued…</span>
+          <a class="roll" href="#top"><span data-text="Back to top ↑">Back to top ↑</span></a>
+        </footer>
+      </section>
+    </main>
+
+    <script src="vendor/gsap.min.js"></script>
+    <script src="vendor/ScrollTrigger.min.js"></script>
+    <script src="vendor/lenis.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

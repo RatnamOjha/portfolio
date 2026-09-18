@@ -1,0 +1,9 @@
+.DS_Store
+_site/
+
+# Local-only: the previous design backup and scratch folders
+work/
+outputs/
+
+# Commercial track — not licensed for public hosting
+assets/everything-i-am.mp3
