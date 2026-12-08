@@ -246,12 +246,48 @@
 
           <div class="arsenal-track">
             <article class="gadget">
+              <div class="gadget-visual gadget-visual--contextgraph" aria-hidden="true">
+                <div class="gadget-layer">
+                  <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet">
+                    <path class="graph-edge" d="M72 130 155 76 245 105 328 61M72 130 155 184 245 155 328 199M155 76 155 184M245 105 245 155M155 76 245 155M155 184 245 105" />
+                    <path class="graph-route" d="M72 130 155 76 245 105 328 61" />
+                    <circle class="graph-node graph-node--task" cx="72" cy="130" r="18" />
+                    <circle class="graph-node graph-node--skill" cx="155" cy="76" r="13" />
+                    <circle class="graph-node graph-node--tool" cx="245" cy="105" r="15" />
+                    <circle class="graph-node graph-node--tool" cx="328" cy="61" r="11" />
+                    <circle class="graph-node graph-node--dim" cx="155" cy="184" r="10" />
+                    <circle class="graph-node graph-node--dim" cx="245" cy="155" r="11" />
+                    <circle class="graph-node graph-node--dim" cx="328" cy="199" r="8" />
+                    <text x="72" y="168">TASK</text><text x="155" y="43">SKILL</text><text x="263" y="91">TOOLS</text>
+                  </svg>
+                  <span class="context-query">support · resolve order</span>
+                </div>
+                <span class="halftone"></span>
+              </div>
+              <div class="gadget-body">
+                <p class="gadget-index">01 / MCP × Context routing</p>
+                <h3>ContextGraph</h3>
+                <p class="gadget-desc">Routes agent tasks through a HydraDB graph to retrieve the relevant skills, MCP tools, dependencies and resolved entities—so agents can work with large catalogs without loading every tool definition.</p>
+                <dl class="gadget-stats">
+                  <div><dt>Demo catalog</dt><dd data-count="100">100</dd></div>
+                  <div><dt>Retrieval strategies</dt><dd data-count="4">4</dd></div>
+                  <div><dt>Dependency cap</dt><dd>4 hops</dd></div>
+                </dl>
+                <p class="gadget-stack">Python · FastAPI · HydraDB · OpenCypher · SlateDB · JavaScript</p>
+                <div class="gadget-links">
+                  <a class="gadget-link" href="https://contextgraph-demo.onrender.com/" target="_blank" rel="noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                  <a class="gadget-link" href="https://github.com/RatnamOjha/contextgraph-hydradb" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gadget">
               <div class="gadget-visual gadget-visual--intent" aria-hidden="true">
                 <div class="gadget-layer"><span class="orb orb-one"></span><span class="orb orb-two"></span><svg viewBox="0 0 400 260" preserveAspectRatio="none"><path d="M12 202 C78 90 133 84 202 139 S314 231 390 52" /><path d="M33 224 C94 164 147 176 187 204 S302 242 376 126" /><circle cx="202" cy="139" r="44" /></svg><span class="verdicts"><b>Allow</b><b>Review</b><b>Deny</b></span></div>
                 <span class="halftone"></span>
               </div>
               <div class="gadget-body">
-                <p class="gadget-index">01 / AI agents × payments</p>
+                <p class="gadget-index">02 / AI agents × payments</p>
                 <h3>IntentGuard</h3>
                 <p class="gadget-desc">A policy-enforcement gateway between autonomous AI agents and payment systems. Every action gets allow, human review or deny — from signed intent, spend caps and risk scoring.</p>
                 <dl class="gadget-stats">
@@ -261,28 +297,6 @@
                 </dl>
                 <p class="gadget-stack">Python · FastAPI · PostgreSQL · OPA/Rego · Redis · Next.js · Docker</p>
                 <div class="gadget-links"><a class="gadget-link" href="https://github.com/RatnamOjha/IntentGuard" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
-              </div>
-            </article>
-
-            <article class="gadget">
-              <div class="gadget-visual gadget-visual--cerealia" aria-hidden="true">
-                <div class="gadget-layer"><span class="sun"></span><span class="furrows"></span><span class="bars"><i style="--h: .92"></i><i style="--h: .76"></i><i style="--h: .62"></i><i style="--h: .5"></i><i style="--h: .38"></i><i style="--h: .27"></i></span></div>
-                <span class="halftone"></span>
-              </div>
-              <div class="gadget-body">
-                <p class="gadget-index">02 / Agri-data × ML</p>
-                <h3>Cerealia</h3>
-                <p class="gadget-desc">Ranks crops across 36 Indian states and UTs by risk-adjusted return, not one predicted crop — an ML suitability model combined with yield, price, water and risk data.</p>
-                <dl class="gadget-stats">
-                  <div><dt>Govt. records</dt><dd data-count="246" data-suffix="K">246K</dd></div>
-                  <div><dt>Districts</dt><dd data-count="646">646</dd></div>
-                  <div><dt>Crops</dt><dd data-count="124">124</dd></div>
-                </dl>
-                <p class="gadget-stack">Python · FastAPI · scikit-learn · pandas · React · D3 · Groq</p>
-                <div class="gadget-links">
-                  <a class="gadget-link" href="https://cerealia.onrender.com/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
-                  <a class="gadget-link" href="https://github.com/RatnamOjha/cerealia" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                </div>
               </div>
             </article>
 
@@ -304,6 +318,28 @@
                 <div class="gadget-links">
                   <a class="gadget-link" href="https://ratnamojha.github.io/arvix-mcp-server/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
                   <a class="gadget-link" href="https://github.com/RatnamOjha/arvix-mcp-server" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="gadget">
+              <div class="gadget-visual gadget-visual--cerealia" aria-hidden="true">
+                <div class="gadget-layer"><span class="sun"></span><span class="furrows"></span><span class="bars"><i style="--h: .92"></i><i style="--h: .76"></i><i style="--h: .62"></i><i style="--h: .5"></i><i style="--h: .38"></i><i style="--h: .27"></i></span></div>
+                <span class="halftone"></span>
+              </div>
+              <div class="gadget-body">
+                <p class="gadget-index">04 / Agri-data × ML</p>
+                <h3>Cerealia</h3>
+                <p class="gadget-desc">Ranks crops across 36 Indian states and UTs by risk-adjusted return, not one predicted crop — an ML suitability model combined with yield, price, water and risk data.</p>
+                <dl class="gadget-stats">
+                  <div><dt>Govt. records</dt><dd data-count="246" data-suffix="K">246K</dd></div>
+                  <div><dt>Districts</dt><dd data-count="646">646</dd></div>
+                  <div><dt>Crops</dt><dd data-count="124">124</dd></div>
+                </dl>
+                <p class="gadget-stack">Python · FastAPI · scikit-learn · pandas · React · D3 · Groq</p>
+                <div class="gadget-links">
+                  <a class="gadget-link" href="https://cerealia.onrender.com/" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
+                  <a class="gadget-link" href="https://github.com/RatnamOjha/cerealia" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
                 </div>
               </div>
             </article>
