@@ -312,6 +312,10 @@ img { max-width: 100%; }
 .verdicts b { --c: #3fe08a; padding: .38rem .5rem; border: 1px solid rgba(243, 236, 223, .25); font-weight: 500; color: var(--muted); animation: verdict 4.5s linear infinite; }
 .verdicts b:nth-child(2) { --c: var(--yellow); animation-delay: 1.5s; }
 .verdicts b:nth-child(3) { --c: var(--red); animation-delay: 3s; }
+.intent-flow { position: absolute; left: 50%; bottom: 12%; display: flex; align-items: center; gap: .55rem; width: max-content; max-width: 88%; padding: .65rem .8rem; translate: -50% 0; background: rgba(8, 8, 12, .88); border: 1px solid rgba(243, 236, 223, .24); box-shadow: 0 8px 28px rgba(0, 0, 0, .35); font: 500 9px/1 var(--mono); letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; }
+.intent-flow span { color: var(--muted); }
+.intent-flow b { color: var(--paper); font-weight: 500; }
+.intent-flow i { color: var(--red); font-style: normal; }
 .gadget-visual--cerealia { background: radial-gradient(circle at 68% 22%, rgba(255, 210, 63, .2), transparent 40%), linear-gradient(170deg, #16110b, #0a0a0f 72%); }
 .sun { position: absolute; right: 24%; top: 12%; width: 4.8rem; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 38% 36%, #fff4c9, var(--yellow) 45%, #d99300 78%); box-shadow: 0 0 60px rgba(255, 210, 63, .45); }
 .furrows { position: absolute; left: -30%; right: -30%; bottom: -6%; height: 58%; background: repeating-linear-gradient(90deg, rgba(255, 210, 63, .22) 0 2px, transparent 2px 34px); transform: perspective(260px) rotateX(55deg); transform-origin: 50% 100%; -webkit-mask-image: linear-gradient(transparent, #000 60%); mask-image: linear-gradient(transparent, #000 60%); }
