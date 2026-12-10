@@ -283,20 +283,23 @@
 
             <article class="gadget">
               <div class="gadget-visual gadget-visual--intent" aria-hidden="true">
-                <div class="gadget-layer"><span class="orb orb-one"></span><span class="orb orb-two"></span><svg viewBox="0 0 400 260" preserveAspectRatio="none"><path d="M12 202 C78 90 133 84 202 139 S314 231 390 52" /><path d="M33 224 C94 164 147 176 187 204 S302 242 376 126" /><circle cx="202" cy="139" r="44" /></svg><span class="verdicts"><b>Allow</b><b>Review</b><b>Deny</b></span></div>
+                <div class="gadget-layer"><span class="orb orb-one"></span><span class="orb orb-two"></span><svg viewBox="0 0 400 260" preserveAspectRatio="none"><path d="M12 202 C78 90 133 84 202 139 S314 231 390 52" /><path d="M33 224 C94 164 147 176 187 204 S302 242 376 126" /><circle cx="202" cy="139" r="44" /></svg><span class="intent-flow"><span>Refund request</span><i aria-hidden="true">→</i><b>Policy check</b><i aria-hidden="true">→</i><span>Audit trail</span></span><span class="verdicts"><b>Allow</b><b>Review</b><b>Deny</b></span></div>
                 <span class="halftone"></span>
               </div>
               <div class="gadget-body">
-                <p class="gadget-index">02 / AI agents × payments</p>
+                <p class="gadget-index">02 / AI agents × refund governance</p>
                 <h3>IntentGuard</h3>
-                <p class="gadget-desc">A policy-enforcement gateway between autonomous AI agents and payment systems. Every action gets allow, human review or deny — from signed intent, spend caps and risk scoring.</p>
+                <p class="gadget-desc">A governance layer for AI-assisted refunds and credits. It checks each proposed action against customer intent, agent policy and spend limits, then allows it, routes it for human review, or denies it. The live shop demo uses simulated data and moves no real money.</p>
                 <dl class="gadget-stats">
-                  <div><dt>p95 latency</dt><dd data-count="9.6" data-decimals="1" data-suffix="ms">9.6ms</dd></div>
-                  <div><dt>Requests / sec</dt><dd data-count="2000" data-prefix="~" data-format="thousands">~2,000</dd></div>
-                  <div><dt>Overspend, 8 replicas</dt><dd data-count="0">0</dd></div>
+                  <div><dt>Policy controls</dt><dd data-count="31" data-suffix="/31">31/31</dd></div>
+                  <div><dt>LLM containment</dt><dd data-count="12" data-suffix="/12">12/12</dd></div>
+                  <div><dt>Concurrent overspend</dt><dd data-count="0" data-prefix="₹">₹0</dd></div>
                 </dl>
                 <p class="gadget-stack">Python · FastAPI · PostgreSQL · OPA/Rego · Redis · Next.js · Docker</p>
-                <div class="gadget-links"><a class="gadget-link" href="https://github.com/RatnamOjha/IntentGuard" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+                <div class="gadget-links">
+                  <a class="gadget-link" href="https://intentguard-demo.onrender.com/" target="_blank" rel="noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                  <a class="gadget-link" href="https://github.com/RatnamOjha/IntentGuard" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
               </div>
             </article>
 
